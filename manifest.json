@@ -1,0 +1,21 @@
+{
+  "name": "NutriAI: Your AI-Powered Nutrition Guide",
+  "short_name": "NutriAI",
+  "description": "A smart food and nutrition tracker that uses Google's Gemini AI to provide instant nutritional information.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f9fafb",
+  "theme_color": "#00b359",
+  "icons": [
+    {
+      "src": "/icons/icon-192x192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/icons/icon-512x512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}

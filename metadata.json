@@ -1,0 +1,7 @@
+{
+  "name": "NutriAI: Your AI-Powered Nutrition Guide",
+  "description": "A smart food and nutrition tracker that uses Google's Gemini AI to provide instant nutritional information from natural language queries or photos. Log your meals, track your macros, and get insights into your daily intake.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
