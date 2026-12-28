@@ -65,6 +65,7 @@ const Login: React.FC<LoginProps> = () => {
                 <div className="bg-white dark:bg-gray-800 shadow-2xl rounded-2xl p-8">
                     <h2 className="text-2xl font-bold text-center text-gray-800 dark:text-gray-200 mb-2">
                         {isLoginView ? 'Welcome Back!' : 'Create Your Account'}
+                        <small className="block text-sm font-normal">Local demo only. Use a fictional email and a throwaway password. Credentials are readable in browser storage.</small>
                     </h2>
                     <p className="text-center text-gray-500 dark:text-gray-400 mb-6">
                         {isLoginView ? 'Sign in to continue your journey.' : 'Get started with your personal nutrition guide.'}
